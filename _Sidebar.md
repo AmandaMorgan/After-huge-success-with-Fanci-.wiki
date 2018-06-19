@@ -1,1 +1,0 @@
-[amazon](https://i.imgur.com/RPH2qLv.gif)
